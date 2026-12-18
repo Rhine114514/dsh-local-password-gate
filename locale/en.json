@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local password lock",
+    "description": "Adds an entry password and recovery question to DeepSeek Harness: set them on first use, then verify whenever the page is reopened or the app starts. The page locks automatically after a configurable period without activity (default 5 minutes, adjustable in plugin settings). Three wrong passwords or recovery answers lock entry for 5 minutes. With the correct answer, the password can be changed; reusing the old password is rejected. Password and answer are kept as salted hashes on this machine; this is a local interface lock, not encryption, OS security, or an API boundary."
+  }
+}

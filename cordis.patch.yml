@@ -1,0 +1,3 @@
+- insert:
+    - id: local-password-gate
+      name: '@local/local-password-gate'

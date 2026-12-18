@@ -1,0 +1,55 @@
+{
+  "name": "@local/local-password-gate",
+  "version": "1.2.0",
+  "description": "A local entry-password lock for DeepSeek Harness with a recovery question, a three-attempt limit, a five-minute cooldown, and an idle auto-lock adjustable in plugin settings.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rhine114514",
+  "homepage": "https://github.com/Rhine114514/dsh-local-password-gate#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rhine114514/dsh-local-password-gate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rhine114514/dsh-local-password-gate/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "security",
+    "password-lock"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.20.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "gate-core.js",
+    "route.js",
+    "policy.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
